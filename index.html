@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNC EDUCATION | Professional Markaz</title>
+    <style>
+        /* 1. ASOSIY SOZLAMALAR */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background-color: #f4f7f6; font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; overflow-x: hidden; }
+
+        /* 2. NAVBAR (MOSLASHUVCHAN) */
+        .navbar {
+            background-color: #1a1a1a;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+        }
+        .nav-container {
+            width: 90%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-box img { height: 55px; width: auto; }
+
+        /* DESKTOP MENU */
+        .nav-links { display: flex; list-style: none; align-items: center; }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+        .nav-links a:hover { color: #d32f2f; }
+        /* MOBILE MENU TUGMASI (HAMBURGER) */
+        .menu-btn {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+        .menu-btn span {
+            width: 30px;
+            height: 3px;
+            background: white;
+            transition: 0.3s;
+        }
+        /* MOBILE MENU DROPDOWN */
+        .mobile-menu {
+            position: fixed;
+            top: 80px;
+            left: -100%;
+            width: 100%;
+            height: calc(100vh - 80px);
+            background: #1a1a1a;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 50px;
+            transition: 0.5s;
+            z-index: 999;
+        }
+        .mobile-menu.active { left: 0; }
+        .mobile-menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        /* 3. KONTENT MOSLASHUVCHANLIGI */
+        .container { padding: 40px 20px; max-width: 1100px; margin: 0 auto; text-align: center; }
+        .hero-title { font-size: 3rem; font-weight: 800; margin-bottom: 10px; }
+        .hero-image { width: 100%; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); margin: 20px 0; }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .info-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            border-top: 5px solid #d32f2f;
+            text-align: left;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* FOOTER MOSLASHUVCHANLIGI */
+        .site-footer { background: #1a1a1a; color: white; padding: 60px 20px; margin-top: 50px; }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 40px;
+        }
+        .social-icons { display: flex; gap: 15px; margin-top: 15px; }
+        .social-icons img { width: 40px; transition: 0.3s; }
+        .social-icons img:hover { transform: translateY(-5px); }
+
+        /* 4. MEDIA QUERIES (EKRANGA MOSLASH) */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .menu-btn { display: flex; }
+            .hero-title { font-size: 2rem; }
+            .footer-content { flex-direction: column; text-align: center; }
+            .social-icons { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-box"><img src="logo.png" alt="CNC LOGO"></div>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Bosh Sahifa</a></li>
+                <li><a href="kurslar.html">Kurslar</a></li>
+                <li><a href="galereya.html">Galereya</a></li>
+                <li><a href="aloqa.html">Aloqa</a></li>
+            </ul>
+
+            <div class="menu-btn" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" onclick="toggleMenu()">Bosh Sahifa</a>
+        <a href="kurslar.html" onclick="toggleMenu()">Kurslar</a>
+        <a href="galereya.html" onclick="toggleMenu()">Galereya</a>
+        <a href="aloqa.html" onclick="toggleMenu()">Aloqa</a>
+    </div>
+
+    <div class="container">
+        <h1 class="hero-title">CNC EDUCATION</h1>
+        <p style="color: #666;">Zamonaviy muhandislik va CNC texnologiyalari markazi</p>
+        <img src="Cnceducation.jpg" alt="Workshop" class="hero-image">
+
+        <div class="info-grid">
+            <div class="info-card">
+                <h3 style="color:#d32f2f;">Biz haqimizda</h3>
+                <p>Bizning markazimizda siz eng zamonaviy CNC stanoklarida amaliy tajriba orttirishingiz va professional muhandis bo'lishingiz mumkin.</p>
+            </div>
+            <div class="info-card">
+                <h3 style="color:#d32f2f;">Nega biz?</h3>
+                <p>✔️ Zamonaviy uskunalar<br>✔️ Tajribali ustozlar<br>✔️ Ishga joylashishga ko'mak</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div>
+                <h4>ALOQA MA'LUMOTLARI</h4>
+                <p>📞 <a href="tel:+998943343495" style="color:white; text-decoration:none;">+998 94 334 34 95</a></p>
+                <p>📍 Toshkent shahri, CNC EDUCATION</p>
+            </div>
+            <div>
+                <h4>IJTIMOIY TARMOQLAR</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com/abdurahmonoyxojayev" target="_blank"><img src="Instagram.png"></a>
+                    <a href="https://t.me/abdurahmon_oyxojayev" target="_blank"><img src="Telegram.png"></a>
+                    <a href="https://youtube.com/@abdurahmonoyxojayev4449" target="_blank"><img src="Youtube.png"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>

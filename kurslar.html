@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurslarimiz | CNC EDUCATION</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            background-color: #f4f7f6; 
+            color: #333; 
+            line-height: 1.6;
+        }
+
+        /* Sarlavha qismi */
+        .header {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #d32f2f;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Kurs kartochkalari */
+        .course-detail {
+            background: white;
+            margin-bottom: 40px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .course-detail::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 8px;
+            height: 100%;
+            background: #d32f2f;
+        }
+
+        h2 { color: #1a1a1a; margin-bottom: 15px; display: flex; align-items: center; }
+        h2 span { background: #d32f2f; color: white; padding: 5px 12px; border-radius: 5px; margin-right: 15px; font-size: 16px; }
+        
+        .info-row { display: flex; gap: 20px; margin-bottom: 20px; flex-wrap: wrap; }
+        .info-tag { background: #eee; padding: 5px 15px; border-radius: 20px; font-size: 14px; font-weight: bold; }
+
+        p { margin-bottom: 15px; text-align: justify; }
+        
+        ul { margin-left: 20px; margin-bottom: 20px; }
+        ul li { margin-bottom: 8px; }
+
+        .back-home {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: #1a1a1a;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .back-home:hover { background-color: #d32f2f; }
+
+        /* Mobil moslashuv */
+        @media (max-width: 600px) {
+            h2 { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>CNC EDUCATION KURSLARI</h1>
+        <p>Kelajak muhandislarini tayyorlaymiz</p>
+    </div>
+
+    <div class="container">
+
+        <div class="course-detail" id="milling">
+            <h2><span>01</span> CNC MILLING (Фрезерный ишлов бериш)</h2>
+            <div class="info-row">
+                <div class="info-tag">🕒 Davomiyligi: 3 oy</div>
+                <div class="info-tag">🛠 Amaliyot: 70%</div>
+            </div>
+            <p>Ushbu kursda siz 3 va 4 o‘qli frezerlash stanoklarini boshqarishni noldan o‘rganasiz. Kurs quyidagilarni o‘z ichiga oladi:</p>
+            <ul>
+                <li>Stanok konstruksiyasi va asbob-uskunalar bilan tanishish;</li>
+                <li>G va M kodlari yordamida dastur yozish;</li>
+                <li>Stanokda detallarni bazalash va o‘lcham olish;</li>
+                <li>Tayyor detalni stanokda kesib chiqarish.</li>
+            </ul>
+        </div>
+
+        <div class="course-detail" id="lathe">
+            <h2><span>02</span> CNC LATHE (Токарный ишлов бериш)</h2>
+            <div class="info-row">
+                <div class="info-tag">🕒 Davomiyligi: 2.5 oy</div>
+                <div class="info-tag">🛠 Amaliyot: 80%</div>
+            </div>
+            <p>Tokarlik stanoklarida aylanish jismi bo‘lgan detallarga (vallar, vtulka, rezbalar) yuqori aniqlikda ishlov berishni o‘rgatamiz.</p>
+            <ul>
+                <li>Kesuvchi asboblarni (pichoqlarni) tanlash va o‘rnatish;</li>
+                <li>Turli xil qadamli rezbalarni ochish dasturlari;</li>
+                <li>Stanok boshqaruv paneli (Fanuc, Siemens) bilan ishlash;</li>
+                <li>Chizmalarni o‘qish va texnologik xarita tuzish.</li>
+            </ul>
+        </div>
+
+        <div class="course-detail" id="solidworks">
+            <h2><span>03</span> SOLIDWORKS (3D Modellashtirish)</h2>
+            <div class="info-row">
+                <div class="info-tag">🕒 Davomiyligi: 2 oy</div>
+                <div class="info-tag">💻 Yo'nalish: IT/Muhandislik</div>
+            </div>
+            <p>Dasturlashdan oldin detalni chizish kerak. SolidWorks kursida siz murakkab detallarni 3D ko‘rinishida loyihalashni o‘rganasiz.</p>
+            <ul>
+                <li>2D eskizlardan 3D modellarga o‘tish;</li>
+                <li>Murakkab yig‘ma (Assembly) detallar yaratish;</li>
+                <li>Detallarni og‘irligi va chidamliligini hisoblash;</li>
+                <li>Tayyor loyihani chizma ko‘rinishiga keltirish (Exporting).</li>
+            </ul>
+        </div>
+
+        <div class="course-detail" id="solidcam">
+            <h2><span>04</span> SOLIDCAM (CAM Dasturlash)</h2>
+            <div class="info-row">
+                <div class="info-tag">🕒 Davomiyligi: 2 oy</div>
+                <div class="info-tag">⚡️ Daraja: Professional</div>
+            </div>
+            <p>Bu kurs qo‘lda dastur yozishni avtomatlashtirishni o‘rgatadi. Kompyuterda chizilgan detalni stanok tushunadigan kodga aylantirish san’ati.</p>
+            <ul>
+                <li>2.5D va 3D ishlov berish strategiyalari;</li>
+                <li>Asboblar harakat trayektoriyasini optimallashtirish;</li>
+                <li>Simulyatsiya yordamida stanokda urilishlarni oldini olish;</li>
+                <li>Post-processor bilan ishlash va G-kod generatsiya qilish.</li>
+            </ul>
+        </div>
+
+        <center>
+            <a href="index.html" class="back-home">⬅️ Bosh sahifaga qaytish</a>
+        </center>
+    </div>
+
+</body>
+</html>

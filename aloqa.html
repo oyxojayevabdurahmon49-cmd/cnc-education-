@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloqa | CNC EDUCATION</title>
+    <style>
+        /* 1. ASOSIY STILLAR */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            background-color: #f4f7f6; 
+            color: #333; 
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #1a1a1a;
+            height: 80px;
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-container {
+            width: 95%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-links { display: flex; list-style: none; }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 30px 15px;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        .nav-links a:hover { background: #d32f2f; }
+
+        /* ALOQA KONTENTI */
+        .contact-wrapper {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        /* MA'LUMOTLAR BLOKI */
+        .info-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            border-top: 6px solid #d32f2f;
+        }
+        .info-card h2 { margin-bottom: 25px; color: #1a1a1a; }
+        .info-item { margin-bottom: 20px; }
+        .info-item h4 { color: #d32f2f; margin-bottom: 5px; }
+        .info-item p { color: #555; font-size: 16px; }
+
+        /* IJTIMOIY TARMOQLAR */
+        .social-box {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .social-box h4 { margin-bottom: 15px; color: #1a1a1a; }
+        .social-links { display: flex; gap: 15px; }
+        .social-links img {
+            width: 45px;
+            height: 45px;
+            transition: 0.3s;
+        }
+        .social-links img:hover { transform: scale(1.15); }
+
+        /* FORMA */
+        .form-card {
+            background: #1a1a1a;
+            padding: 35px;
+            border-radius: 15px;
+            color: white;
+        }
+        .form-card h2 { color: #d32f2f; margin-bottom: 25px; }
+        .input-group { margin-bottom: 20px; }
+        .input-group label { display: block; margin-bottom: 8px; font-size: 14px; color: #ccc; }
+        .input-group input, .input-group textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 5px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+        .submit-btn {
+            background: #d32f2f;
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .submit-btn:hover { background: #b71c1c; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-box"><img src="logo.png" style="height: 60px;"></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Bosh Sahifa</a></li>
+                <li><a href="kurslar.html">Kurslar</a></li>
+                <li><a href="galereya.html">Galereya</a></li>
+                <li><a href="aloqa.html">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="contact-wrapper">
+        <div class="contact-grid">
+            
+            <div class="info-card">
+                <h2>Biz bilan bog'laning</h2>
+                
+                <div class="info-item">
+                    <h4>📍 Manzil</h4>
+                    <p>Toshkent shahri, CNC EDUCATION o'quv markazi</p>
+                </div>
+                
+                <div class="info-item">
+                    <h4>📞 Telefon</h4>
+                    <p><a href="tel:+998943343495" style="color: inherit; text-decoration: none;">+998 94 334 34 95</a></p>
+                </div>
+
+                <div class="info-item">
+                    <h4>📧 Email</h4>
+                    <p>oyxojayevabdurahmon49@gmail.com</p>
+                </div>
+
+                <div class="social-box">
+                    <h4>Bizni kuzatib boring:</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/abdurahmonoyxojayev?igshid=OGQ5ZDc2ODk2ZA%3D%3D" target="_blank"><img src="Instagram.png" alt="Instagram"></a>
+                        <a href="https://www.facebook.com/share/18Z92joxQw/" target="_blank"><img src="Facebook.png" alt="Facebook"></a>
+                        <a href="https://www.youtube.com/@abdurahmonoyxojayev4449" target="_blank"><img src="Youtube.png" alt="YouTube"></a>
+                        <a href="https://t.me/abdurahmon_oyxojayev" target="_blank"><img src="Telegram.png" alt="Telegram"></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <h2>Xabar yuboring</h2>
+                <form>
+                    <div class="input-group">
+                        <label>To'liq ismingiz</label>
+                        <input type="text" placeholder="Masalan: Abdurahmon Oyxo'jayev" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Telefon raqamingiz</label>
+                        <input type="tel" placeholder="+998" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Xabaringiz</label>
+                        <textarea rows="4" placeholder="Savolingiz yoki taklifingizni yozing..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">YUBORISH</button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 50px;">
+        <a href="index.html" style="color: #d32f2f; text-decoration: none; font-weight: bold;">🏠 BOSH SAHIFAGA QAYTISH</a>
+    </div>
+
+</body>
+</html>

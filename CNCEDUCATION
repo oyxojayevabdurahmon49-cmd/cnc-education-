@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNCEDUCATION</title>
+</head>
+<body>
+
+    <h1>CNCEDUCATION O'QUV MARKAZI</h1>
+    <p>Bizning markazda zamonaviy kasblarni o'rganasiz!</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Cncmachine.jpg" alt="CNC frezerlash stanogi ish jarayonida">
+    <h3>Bizning kurslarimiz:</h3>
+    <ul>
+        <li>CNC MILLING (ЧПУ ФРЕЗЕРНИЙ)</li>
+        <li>CNC LATHE (ЧПУ ТОКАРНИЙ)</li>
+        <li>SOLIDWORKS</li>
+        <li>SOLIDCAM</li>
+    </ul>
+</body>
+</html>
